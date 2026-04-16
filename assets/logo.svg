@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 60" fill="none">
+  <style>
+    .w { font-family: "Anton", "Archivo Black", Impact, sans-serif; font-weight: 900; font-size: 52px; letter-spacing: -2px; }
+  </style>
+  <text x="0" y="46" class="w" fill="#FFF4E6">STACK</text>
+  <text x="152" y="46" class="w" fill="#B8FF2C">'D</text>
+  <circle cx="210" cy="14" r="5" fill="#FF5A1F"/>
+</svg>
